@@ -17,8 +17,6 @@ This is taken from the field of ```-v``` in ```damascus -init``` command. ```70`
 ##### Applications
 This field contains ```1...N``` numbers of application element, which represent each model of ```service.xml``` of Service. For more details of ```service.xml```, please see [SERVICE BUILDER](https://dev.liferay.com/develop/tutorials/-/knowledge_base/7-0/service-builder)
 
-- - -
-
 ## Application element
 As explained in Root element, application element represent a model of ```service.xml```. 
 
@@ -47,5 +45,5 @@ Each field in a model.
 * title : Title of this field. This is used as a title for a list in a view.
 * showFieldInView : (TBI) displayed in a view if it's true
 * reqired : Reqired validation will be created if it's true
-- - -
+
 ## Asset element
