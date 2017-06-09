@@ -1,3 +1,4 @@
+## Introduction
 Damascus is a Liferay Blade tool extension for generating scaffoldings of Service builder portlet with CRUD functionality based on a configuration json file, base.json. 
 
 The list of what Damascus automaticaly generate is as follows
