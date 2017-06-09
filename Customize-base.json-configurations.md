@@ -1,6 +1,6 @@
 base.json is the configration file for scaffoldings. when you run ```damascus -init```, damascus creates the template of base.json file. This document explains each configration.
 
-#### Root elements
+### Root elements
 These values are defined only once in base.json.
 
 ##### projectName
