@@ -1,8 +1,4 @@
-# Damascus
-
-[![Build Status](https://travis-ci.org/yasuflatland-lf/damascus.svg?branch=master)](https://travis-ci.org/yasuflatland-lf/damascus)
-
-Damascus is a Liferay Blade tool extension for generating scaffoldings of Service builder portlet with CRUD functionality based on a configuration json file, base.json. For more detailed usage, pleaase see https://github.com/yasuflatland-lf/damascus/wiki
+Damascus is a Liferay Blade tool extension for generating scaffoldings of Service builder portlet with CRUD functionality based on a configuration json file, base.json. 
 
 The list of what Damascus automaticaly generate is as follows
 * CRUD functionality with a model
