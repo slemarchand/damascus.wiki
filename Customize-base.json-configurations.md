@@ -3,8 +3,6 @@ base.json is the configration file for scaffoldings. when you run ```damascus -i
 
 There are still bunch of fields that aren't valid for configuration because they aren't implimented yet. Those fields are tagged *TBI* (To to implimented) in this document.
 
-- - -
-
 ## Root elements
 These values are defined only once in base.json.
 
