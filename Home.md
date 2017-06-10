@@ -3,7 +3,6 @@ Damascus is a Liferay Blade tool extension for generating scaffoldings of Servic
 
 ## What does Damascus automatically generate?
 
-
 * CRUD functionality with a model
     * CRUD api / corresponding jsp pages
     * Document & Library access field (if you have a corresponding field in base.json)
@@ -19,4 +18,4 @@ Damascus is a Liferay Blade tool extension for generating scaffoldings of Servic
 * Activities (The activities on the portlet will be recorded and visible on an activity portlet)
 * Multiple service builder portlets at once
 
-Damascus just generate the scaffolding codes, so you need to customize them according to your requirements. Please see [codes where you need to impliment](https://github.com/yasuflatland-lf/damascus/wiki/3.-Where-requires-custom-implimentations) for more details.
+Damascus just generates the scaffolding codes, so you need to customize them according to your requirements. Please see [codes where you need to impliment](https://github.com/yasuflatland-lf/damascus/wiki/3.-Where-requires-custom-implimentations) for more details.
