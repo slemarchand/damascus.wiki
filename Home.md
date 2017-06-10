@@ -17,4 +17,4 @@ Damascus is a Liferay Blade tool extension for generating scaffoldings of Servic
 * Activities (The activities on the portlet will be recorded and visible on an activity portlet)
 * Multiple service builder portlets at once
 
-These areas are required to be implemented according to your requirements. Please see (codes where you need to impliment)[https://github.com/yasuflatland-lf/damascus/wiki/3.-Where-requires-custom-implimentations] for more details.
+These areas are required to be implemented according to your requirements. Please see [codes where you need to impliment](https://github.com/yasuflatland-lf/damascus/wiki/3.-Where-requires-custom-implimentations) for more details.
