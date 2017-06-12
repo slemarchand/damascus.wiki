@@ -36,10 +36,6 @@ curl https://raw.githubusercontent.com/yasuflatland-lf/damascus/master/installer
 1. Download [jpm](https://raw.githubusercontent.com/jpm4j/jpm4j.installers/master/dist/jpm-setup.exe) and install.
 2. Install damascus.jar with jpm as follows. ```jpm install https://github.com/yasuflatland-lf/damascus/raw/master/latest/damascus.jar```
 
-## How to update
-1. Run ```jpm remove damascus``` to uninstall damascus.
-2. Follow How to install section to install again
-
 ## How can I use this tool?
 Let's make a Todo app with damascus
 1. Create a Liferay workspace with Blade cli or Liferay IDE / Liferay Developer Studio. For more details, please see https://dev.liferay.com/develop/tutorials/-/knowledge_base/7-0/blade-cli
@@ -48,6 +44,13 @@ Let's make a Todo app with damascus
 4. Type ```damascus -create``` and damascus will create a scaffolding service and portlet according to the base.json file.
 5. Start up your Liferay server and in the ```Todo``` folder, type ```blade deploy```. Blade will run properly and service and portlet will be deployed.
 6. Once you create the project, you don't need to use Damascus. When you want to customize services, modify service.xml and *Impl classes and run ```gradle buildService``` as general service builder portlets
+
+## How can I cusutomzie ```base.json```?
+Please see [here](https://github.com/yasuflatland-lf/damascus/wiki/1.-Customize-base.json-configurations) for the detailed configurations.
+
+## How to update
+1. Run ```jpm remove damascus``` to uninstall damascus.
+2. Follow How to install section to install again
 
 ## How can I customize the generated codes?
 ```TODO``` comments are inserted where you need to customize is required. For more details, please see [here](https://github.com/yasuflatland-lf/damascus/wiki/3.-Where-requires-custom-implimentations)
